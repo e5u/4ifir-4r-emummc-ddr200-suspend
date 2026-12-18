@@ -1,0 +1,1042 @@
+{
+  "format": "4ifir-4r-emummc-ddr200-patch",
+  "base_sha256": "f8b32bf51271fa58263599e965ec13794f0675b4a76d2c429f818e03cde9e931",
+  "result_sha256": "4c02e68b90fc494e795c364d319f335e3c9e82b45ef3c63b294e0416e305f5e1",
+  "file_size": 1073280,
+  "kipm_header_size": 128,
+  "address_note": "image VA = file offset - 0x80; IDA database EA = VA + 0x80 because the 0x80-byte KIPM header is file offset 0",
+  "ranges": [
+    {
+      "file_offset_start": "0x8bf4",
+      "file_offset_end_exclusive": "0x8bf8",
+      "original_hex": "cbe8ff97",
+      "patched_hex": "c3760014"
+    },
+    {
+      "file_offset_start": "0x8e84",
+      "file_offset_end_exclusive": "0x8e88",
+      "original_hex": "efefff97",
+      "patched_hex": "7f760014"
+    },
+    {
+      "file_offset_start": "0x8ff0",
+      "file_offset_end_exclusive": "0x8ff2",
+      "original_hex": "f403",
+      "patched_hex": "6476"
+    },
+    {
+      "file_offset_start": "0x8ff3",
+      "file_offset_end_exclusive": "0x8ff4",
+      "original_hex": "aa",
+      "patched_hex": "14"
+    },
+    {
+      "file_offset_start": "0x90f8",
+      "file_offset_end_exclusive": "0x90fc",
+      "original_hex": "00008052",
+      "patched_hex": "62750014"
+    },
+    {
+      "file_offset_start": "0x261c0",
+      "file_offset_end_exclusive": "0x261c6",
+      "original_hex": "000000000000",
+      "patched_hex": "fd7bb8a9fd03"
+    },
+    {
+      "file_offset_start": "0x261c7",
+      "file_offset_end_exclusive": "0x261d2",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "91f35301a9f55b02a9f303"
+    },
+    {
+      "file_offset_start": "0x261d3",
+      "file_offset_end_exclusive": "0x261de",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "aaf40301aaf503022ae0e3"
+    },
+    {
+      "file_offset_start": "0x261df",
+      "file_offset_end_exclusive": "0x261e1",
+      "original_hex": "0000",
+      "patched_hex": "91c1"
+    },
+    {
+      "file_offset_start": "0x261e2",
+      "file_offset_end_exclusive": "0x261e9",
+      "original_hex": "00000000000000",
+      "patched_hex": "8052e203152a23"
+    },
+    {
+      "file_offset_start": "0x261ea",
+      "file_offset_end_exclusive": "0x261ed",
+      "original_hex": "000000",
+      "patched_hex": "805204"
+    },
+    {
+      "file_offset_start": "0x261ee",
+      "file_offset_end_exclusive": "0x261f6",
+      "original_hex": "0000000000000000",
+      "patched_hex": "8052107bff97ff33"
+    },
+    {
+      "file_offset_start": "0x261f7",
+      "file_offset_end_exclusive": "0x261fa",
+      "original_hex": "000000",
+      "patched_hex": "f9ff6b"
+    },
+    {
+      "file_offset_start": "0x261fb",
+      "file_offset_end_exclusive": "0x261fc",
+      "original_hex": "00",
+      "patched_hex": "b9"
+    },
+    {
+      "file_offset_start": "0x261fd",
+      "file_offset_end_exclusive": "0x26201",
+      "original_hex": "00000000",
+      "patched_hex": "0880d220"
+    },
+    {
+      "file_offset_start": "0x26202",
+      "file_offset_end_exclusive": "0x2620a",
+      "original_hex": "0000000000000000",
+      "patched_hex": "c0f2f40305a9e1e3"
+    },
+    {
+      "file_offset_start": "0x2620b",
+      "file_offset_end_exclusive": "0x26211",
+      "original_hex": "000000000000",
+      "patched_hex": "91e243019103"
+    },
+    {
+      "file_offset_start": "0x26212",
+      "file_offset_end_exclusive": "0x2621e",
+      "original_hex": "000000000000000000000000",
+      "patched_hex": "80d2600240f9a680ff97a001"
+    },
+    {
+      "file_offset_start": "0x2621f",
+      "file_offset_end_exclusive": "0x26226",
+      "original_hex": "00000000000000",
+      "patched_hex": "34600240f9e1c3"
+    },
+    {
+      "file_offset_start": "0x26227",
+      "file_offset_end_exclusive": "0x26229",
+      "original_hex": "0000",
+      "patched_hex": "9182"
+    },
+    {
+      "file_offset_start": "0x2622a",
+      "file_offset_end_exclusive": "0x2622d",
+      "original_hex": "000000",
+      "patched_hex": "805223"
+    },
+    {
+      "file_offset_start": "0x2622e",
+      "file_offset_end_exclusive": "0x26232",
+      "original_hex": "00000000",
+      "patched_hex": "8052ff33"
+    },
+    {
+      "file_offset_start": "0x26233",
+      "file_offset_end_exclusive": "0x2623c",
+      "original_hex": "000000000000000000",
+      "patched_hex": "b94f7aff97e13340b9"
+    },
+    {
+      "file_offset_start": "0x2623d",
+      "file_offset_end_exclusive": "0x26245",
+      "original_hex": "0000000000000000",
+      "patched_hex": "10945220bfbf723f"
+    },
+    {
+      "file_offset_start": "0x26247",
+      "file_offset_end_exclusive": "0x2624d",
+      "original_hex": "000000000000",
+      "patched_hex": "6ae0179f1a02"
+    },
+    {
+      "file_offset_start": "0x2624f",
+      "file_offset_end_exclusive": "0x26250",
+      "original_hex": "00",
+      "patched_hex": "14"
+    },
+    {
+      "file_offset_start": "0x26252",
+      "file_offset_end_exclusive": "0x26264",
+      "original_hex": "000000000000000000000000000000000000",
+      "patched_hex": "8052f35341a9f55b42a9fd7bc8a8c0035fd6"
+    },
+    {
+      "file_offset_start": "0x262c0",
+      "file_offset_end_exclusive": "0x262c6",
+      "original_hex": "000000000000",
+      "patched_hex": "fd7bbaa9fd03"
+    },
+    {
+      "file_offset_start": "0x262c7",
+      "file_offset_end_exclusive": "0x262ce",
+      "original_hex": "00000000000000",
+      "patched_hex": "91f35301a9f303"
+    },
+    {
+      "file_offset_start": "0x262cf",
+      "file_offset_end_exclusive": "0x262d6",
+      "original_hex": "00000000000000",
+      "patched_hex": "aa600240f91f5c"
+    },
+    {
+      "file_offset_start": "0x262d7",
+      "file_offset_end_exclusive": "0x262de",
+      "original_hex": "00000000000000",
+      "patched_hex": "b9e00313aae183"
+    },
+    {
+      "file_offset_start": "0x262df",
+      "file_offset_end_exclusive": "0x262e6",
+      "original_hex": "00000000000000",
+      "patched_hex": "91886eff974001"
+    },
+    {
+      "file_offset_start": "0x262e7",
+      "file_offset_end_exclusive": "0x262ee",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae183"
+    },
+    {
+      "file_offset_start": "0x262ef",
+      "file_offset_end_exclusive": "0x262fd",
+      "original_hex": "0000000000000000000000000000",
+      "patched_hex": "9162e09f52e21fb072b2ffff9780"
+    },
+    {
+      "file_offset_start": "0x262ff",
+      "file_offset_end_exclusive": "0x26306",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e0c340391f0c"
+    },
+    {
+      "file_offset_start": "0x26307",
+      "file_offset_end_exclusive": "0x2630a",
+      "original_hex": "000000",
+      "patched_hex": "71e003"
+    },
+    {
+      "file_offset_start": "0x2630b",
+      "file_offset_end_exclusive": "0x26312",
+      "original_hex": "00000000000000",
+      "patched_hex": "54e00313aae183"
+    },
+    {
+      "file_offset_start": "0x26313",
+      "file_offset_end_exclusive": "0x26318",
+      "original_hex": "0000000000",
+      "patched_hex": "917b6eff97"
+    },
+    {
+      "file_offset_start": "0x26319",
+      "file_offset_end_exclusive": "0x2631a",
+      "original_hex": "00",
+      "patched_hex": "08"
+    },
+    {
+      "file_offset_start": "0x2631b",
+      "file_offset_end_exclusive": "0x26322",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae183"
+    },
+    {
+      "file_offset_start": "0x26323",
+      "file_offset_end_exclusive": "0x26332",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "9102e09f52e21fb072a5ffff974007"
+    },
+    {
+      "file_offset_start": "0x26333",
+      "file_offset_end_exclusive": "0x26338",
+      "original_hex": "0000000000",
+      "patched_hex": "34e0c34039"
+    },
+    {
+      "file_offset_start": "0x26339",
+      "file_offset_end_exclusive": "0x2633a",
+      "original_hex": "00",
+      "patched_hex": "07"
+    },
+    {
+      "file_offset_start": "0x2633b",
+      "file_offset_end_exclusive": "0x2634a",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "35600240f9010180527f7bff978006"
+    },
+    {
+      "file_offset_start": "0x2634b",
+      "file_offset_end_exclusive": "0x26352",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae183"
+    },
+    {
+      "file_offset_start": "0x26353",
+      "file_offset_end_exclusive": "0x26358",
+      "original_hex": "0000000000",
+      "patched_hex": "916b6eff97"
+    },
+    {
+      "file_offset_start": "0x26359",
+      "file_offset_end_exclusive": "0x2635a",
+      "original_hex": "00",
+      "patched_hex": "06"
+    },
+    {
+      "file_offset_start": "0x2635b",
+      "file_offset_end_exclusive": "0x26362",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae183"
+    },
+    {
+      "file_offset_start": "0x26363",
+      "file_offset_end_exclusive": "0x26372",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "9162fe9f52e21fb07295ffff974005"
+    },
+    {
+      "file_offset_start": "0x26373",
+      "file_offset_end_exclusive": "0x26378",
+      "original_hex": "0000000000",
+      "patched_hex": "34e0c34039"
+    },
+    {
+      "file_offset_start": "0x26379",
+      "file_offset_end_exclusive": "0x2637a",
+      "original_hex": "00",
+      "patched_hex": "0c"
+    },
+    {
+      "file_offset_start": "0x2637b",
+      "file_offset_end_exclusive": "0x2637e",
+      "original_hex": "000000",
+      "patched_hex": "121f0c"
+    },
+    {
+      "file_offset_start": "0x2637f",
+      "file_offset_end_exclusive": "0x26382",
+      "original_hex": "000000",
+      "patched_hex": "71c104"
+    },
+    {
+      "file_offset_start": "0x26383",
+      "file_offset_end_exclusive": "0x26392",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "54600240f9610180526d7bff97c001"
+    },
+    {
+      "file_offset_start": "0x26393",
+      "file_offset_end_exclusive": "0x263a6",
+      "original_hex": "00000000000000000000000000000000000000",
+      "patched_hex": "34600240f96101805262028052847dff972001"
+    },
+    {
+      "file_offset_start": "0x263a7",
+      "file_offset_end_exclusive": "0x263ae",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae183"
+    },
+    {
+      "file_offset_start": "0x263af",
+      "file_offset_end_exclusive": "0x263b5",
+      "original_hex": "000000000000",
+      "patched_hex": "91546eff97a0"
+    },
+    {
+      "file_offset_start": "0x263b7",
+      "file_offset_end_exclusive": "0x263c1",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "34010d80526106017920"
+    },
+    {
+      "file_offset_start": "0x263c2",
+      "file_offset_end_exclusive": "0x263c5",
+      "original_hex": "000000",
+      "patched_hex": "805216"
+    },
+    {
+      "file_offset_start": "0x263c7",
+      "file_offset_end_exclusive": "0x263ce",
+      "original_hex": "00000000000000",
+      "patched_hex": "14e00313aae183"
+    },
+    {
+      "file_offset_start": "0x263cf",
+      "file_offset_end_exclusive": "0x263de",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "9102e09f52e21fb0727affff97e001"
+    },
+    {
+      "file_offset_start": "0x263df",
+      "file_offset_end_exclusive": "0x263e6",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e0c34039a001"
+    },
+    {
+      "file_offset_start": "0x263e7",
+      "file_offset_end_exclusive": "0x263f6",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "35600240f901018052547bff972001"
+    },
+    {
+      "file_offset_start": "0x263f7",
+      "file_offset_end_exclusive": "0x263fe",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae183"
+    },
+    {
+      "file_offset_start": "0x263ff",
+      "file_offset_end_exclusive": "0x26405",
+      "original_hex": "000000000000",
+      "patched_hex": "91406eff97a0"
+    },
+    {
+      "file_offset_start": "0x26407",
+      "file_offset_end_exclusive": "0x26411",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "34810180526106017920"
+    },
+    {
+      "file_offset_start": "0x26412",
+      "file_offset_end_exclusive": "0x26415",
+      "original_hex": "000000",
+      "patched_hex": "805202"
+    },
+    {
+      "file_offset_start": "0x26417",
+      "file_offset_end_exclusive": "0x26418",
+      "original_hex": "00",
+      "patched_hex": "14"
+    },
+    {
+      "file_offset_start": "0x2641a",
+      "file_offset_end_exclusive": "0x26428",
+      "original_hex": "0000000000000000000000000000",
+      "patched_hex": "8052f35341a9fd7bc6a8c0035fd6"
+    },
+    {
+      "file_offset_start": "0x26440",
+      "file_offset_end_exclusive": "0x26446",
+      "original_hex": "000000000000",
+      "patched_hex": "fd7bb8a9fd03"
+    },
+    {
+      "file_offset_start": "0x26447",
+      "file_offset_end_exclusive": "0x26452",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "91f35301a9f55b02a9f303"
+    },
+    {
+      "file_offset_start": "0x26453",
+      "file_offset_end_exclusive": "0x26459",
+      "original_hex": "000000000000",
+      "patched_hex": "aa600240f901"
+    },
+    {
+      "file_offset_start": "0x2645a",
+      "file_offset_end_exclusive": "0x26466",
+      "original_hex": "000000000000000000000000",
+      "patched_hex": "8052357cff97e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x26467",
+      "file_offset_end_exclusive": "0x2646e",
+      "original_hex": "00000000000000",
+      "patched_hex": "91266eff97c00b"
+    },
+    {
+      "file_offset_start": "0x2646f",
+      "file_offset_end_exclusive": "0x2647e",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "34600240f901018052327bff97400b"
+    },
+    {
+      "file_offset_start": "0x2647f",
+      "file_offset_end_exclusive": "0x26486",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x26487",
+      "file_offset_end_exclusive": "0x26496",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "9102fe9f52e21fb0724cffff97800a"
+    },
+    {
+      "file_offset_start": "0x26497",
+      "file_offset_end_exclusive": "0x2649e",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e0034139400a"
+    },
+    {
+      "file_offset_start": "0x2649f",
+      "file_offset_end_exclusive": "0x264a6",
+      "original_hex": "00000000000000",
+      "patched_hex": "35e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x264a7",
+      "file_offset_end_exclusive": "0x264a9",
+      "original_hex": "0000",
+      "patched_hex": "9102"
+    },
+    {
+      "file_offset_start": "0x264aa",
+      "file_offset_end_exclusive": "0x264ad",
+      "original_hex": "000000",
+      "patched_hex": "805223"
+    },
+    {
+      "file_offset_start": "0x264ae",
+      "file_offset_end_exclusive": "0x264ba",
+      "original_hex": "000000000000000000000000",
+      "patched_hex": "8052c40180524372ff976009"
+    },
+    {
+      "file_offset_start": "0x264bb",
+      "file_offset_end_exclusive": "0x264c6",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "34e00341391f8003710109"
+    },
+    {
+      "file_offset_start": "0x264c7",
+      "file_offset_end_exclusive": "0x264d0",
+      "original_hex": "000000000000000000",
+      "patched_hex": "54e0c34039e1c74039"
+    },
+    {
+      "file_offset_start": "0x264d1",
+      "file_offset_end_exclusive": "0x264d4",
+      "original_hex": "000000",
+      "patched_hex": "5c1853"
+    },
+    {
+      "file_offset_start": "0x264d6",
+      "file_offset_end_exclusive": "0x264de",
+      "original_hex": "0000000000000000",
+      "patched_hex": "012a1f800c714808"
+    },
+    {
+      "file_offset_start": "0x264df",
+      "file_offset_end_exclusive": "0x264e6",
+      "original_hex": "00000000000000",
+      "patched_hex": "54e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x264e7",
+      "file_offset_end_exclusive": "0x264f6",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "91e2fd9f52e21fb07234ffff978007"
+    },
+    {
+      "file_offset_start": "0x264f7",
+      "file_offset_end_exclusive": "0x26502",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "34e00341391f8003712107"
+    },
+    {
+      "file_offset_start": "0x26503",
+      "file_offset_end_exclusive": "0x26512",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "54600240f9e10180520d7bff97a006"
+    },
+    {
+      "file_offset_start": "0x26513",
+      "file_offset_end_exclusive": "0x26524",
+      "original_hex": "0000000000000000000000000000000000",
+      "patched_hex": "34600240f9e101805262028052247dff97"
+    },
+    {
+      "file_offset_start": "0x26525",
+      "file_offset_end_exclusive": "0x26526",
+      "original_hex": "00",
+      "patched_hex": "06"
+    },
+    {
+      "file_offset_start": "0x26527",
+      "file_offset_end_exclusive": "0x2652e",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x2652f",
+      "file_offset_end_exclusive": "0x26536",
+      "original_hex": "00000000000000",
+      "patched_hex": "91f46dff978005"
+    },
+    {
+      "file_offset_start": "0x26537",
+      "file_offset_end_exclusive": "0x26546",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "34740240f9e00314aaac79ff97f503"
+    },
+    {
+      "file_offset_start": "0x26547",
+      "file_offset_end_exclusive": "0x26556",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "2ae00314aa61018052fc7aff978004"
+    },
+    {
+      "file_offset_start": "0x26557",
+      "file_offset_end_exclusive": "0x26561",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "34e00314aae103152a02"
+    },
+    {
+      "file_offset_start": "0x26562",
+      "file_offset_end_exclusive": "0x2656e",
+      "original_hex": "000000000000000000000000",
+      "patched_hex": "80522b7cff97e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x2656f",
+      "file_offset_end_exclusive": "0x26576",
+      "original_hex": "00000000000000",
+      "patched_hex": "91e46dff97f603"
+    },
+    {
+      "file_offset_start": "0x26577",
+      "file_offset_end_exclusive": "0x26584",
+      "original_hex": "00000000000000000000000000",
+      "patched_hex": "2ae00314aae1018052f07aff97"
+    },
+    {
+      "file_offset_start": "0x26585",
+      "file_offset_end_exclusive": "0x26586",
+      "original_hex": "00",
+      "patched_hex": "03"
+    },
+    {
+      "file_offset_start": "0x26587",
+      "file_offset_end_exclusive": "0x26591",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "34e00314aae103152a22"
+    },
+    {
+      "file_offset_start": "0x26592",
+      "file_offset_end_exclusive": "0x2659a",
+      "original_hex": "0000000000000000",
+      "patched_hex": "80521f7cff977602"
+    },
+    {
+      "file_offset_start": "0x2659b",
+      "file_offset_end_exclusive": "0x265a2",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x265a3",
+      "file_offset_end_exclusive": "0x265aa",
+      "original_hex": "00000000000000",
+      "patched_hex": "91d76dff97e001"
+    },
+    {
+      "file_offset_start": "0x265ab",
+      "file_offset_end_exclusive": "0x265b2",
+      "original_hex": "00000000000000",
+      "patched_hex": "34e00313aae1c3"
+    },
+    {
+      "file_offset_start": "0x265b3",
+      "file_offset_end_exclusive": "0x265ba",
+      "original_hex": "00000000000000",
+      "patched_hex": "91df71ff976001"
+    },
+    {
+      "file_offset_start": "0x265bb",
+      "file_offset_end_exclusive": "0x265c5",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "34740240f9e00314aa21"
+    },
+    {
+      "file_offset_start": "0x265c6",
+      "file_offset_end_exclusive": "0x265cd",
+      "original_hex": "00000000000000",
+      "patched_hex": "8052da7bff9721"
+    },
+    {
+      "file_offset_start": "0x265ce",
+      "file_offset_end_exclusive": "0x265d2",
+      "original_hex": "00000000",
+      "patched_hex": "805261aa"
+    },
+    {
+      "file_offset_start": "0x265d3",
+      "file_offset_end_exclusive": "0x265dd",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "b9011980526106017920"
+    },
+    {
+      "file_offset_start": "0x265de",
+      "file_offset_end_exclusive": "0x265e1",
+      "original_hex": "000000",
+      "patched_hex": "805204"
+    },
+    {
+      "file_offset_start": "0x265e3",
+      "file_offset_end_exclusive": "0x265ec",
+      "original_hex": "000000000000000000",
+      "patched_hex": "14e00313aa36ffff97"
+    },
+    {
+      "file_offset_start": "0x265ee",
+      "file_offset_end_exclusive": "0x26600",
+      "original_hex": "000000000000000000000000000000000000",
+      "patched_hex": "8052f35341a9f55b42a9fd7bc8a8c0035fd6"
+    },
+    {
+      "file_offset_start": "0x26680",
+      "file_offset_end_exclusive": "0x26686",
+      "original_hex": "000000000000",
+      "patched_hex": "fd7bbda9fd03"
+    },
+    {
+      "file_offset_start": "0x26687",
+      "file_offset_end_exclusive": "0x26691",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "91f35301a9f55b02a960"
+    },
+    {
+      "file_offset_start": "0x26693",
+      "file_offset_end_exclusive": "0x2669a",
+      "original_hex": "00000000000000",
+      "patched_hex": "b0151040f95502"
+    },
+    {
+      "file_offset_start": "0x2669b",
+      "file_offset_end_exclusive": "0x266a6",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "b4a10641793f2003714101"
+    },
+    {
+      "file_offset_start": "0x266a7",
+      "file_offset_end_exclusive": "0x266a9",
+      "original_hex": "0000",
+      "patched_hex": "54e0"
+    },
+    {
+      "file_offset_start": "0x266ab",
+      "file_offset_end_exclusive": "0x266ba",
+      "original_hex": "000000000000000000000000000000",
+      "patched_hex": "f01f900a39e00315aa03ffff974001"
+    },
+    {
+      "file_offset_start": "0x266bb",
+      "file_offset_end_exclusive": "0x266bd",
+      "original_hex": "0000",
+      "patched_hex": "34e0"
+    },
+    {
+      "file_offset_start": "0x266bf",
+      "file_offset_end_exclusive": "0x266c1",
+      "original_hex": "0000",
+      "patched_hex": "f021"
+    },
+    {
+      "file_offset_start": "0x266c2",
+      "file_offset_end_exclusive": "0x266c9",
+      "original_hex": "00000000000000",
+      "patched_hex": "805201900a3906"
+    },
+    {
+      "file_offset_start": "0x266cb",
+      "file_offset_end_exclusive": "0x266d1",
+      "original_hex": "000000000000",
+      "patched_hex": "143fa0017181"
+    },
+    {
+      "file_offset_start": "0x266d3",
+      "file_offset_end_exclusive": "0x266d5",
+      "original_hex": "0000",
+      "patched_hex": "54e0"
+    },
+    {
+      "file_offset_start": "0x266d7",
+      "file_offset_end_exclusive": "0x266d9",
+      "original_hex": "0000",
+      "patched_hex": "f021"
+    },
+    {
+      "file_offset_start": "0x266da",
+      "file_offset_end_exclusive": "0x266e0",
+      "original_hex": "000000000000",
+      "patched_hex": "805201900a39"
+    },
+    {
+      "file_offset_start": "0x266e2",
+      "file_offset_end_exclusive": "0x266f8",
+      "original_hex": "00000000000000000000000000000000000000000000",
+      "patched_hex": "80520f79ff97f35341a9f55b42a9fd7bc3a8838aff17"
+    },
+    {
+      "file_offset_start": "0x26700",
+      "file_offset_end_exclusive": "0x26706",
+      "original_hex": "000000000000",
+      "patched_hex": "fd7bbca9fd03"
+    },
+    {
+      "file_offset_start": "0x26707",
+      "file_offset_end_exclusive": "0x26712",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "91f35301a9f55b02a9f303"
+    },
+    {
+      "file_offset_start": "0x26713",
+      "file_offset_end_exclusive": "0x2671e",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "aa610641793f2003714103"
+    },
+    {
+      "file_offset_start": "0x2671f",
+      "file_offset_end_exclusive": "0x26730",
+      "original_hex": "0000000000000000000000000000000000",
+      "patched_hex": "54740240f9e00314aae1018052857aff97"
+    },
+    {
+      "file_offset_start": "0x26731",
+      "file_offset_end_exclusive": "0x26732",
+      "original_hex": "00",
+      "patched_hex": "01"
+    },
+    {
+      "file_offset_start": "0x26733",
+      "file_offset_end_exclusive": "0x2673d",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "34e00313aae2feff97a0"
+    },
+    {
+      "file_offset_start": "0x2673f",
+      "file_offset_end_exclusive": "0x26741",
+      "original_hex": "0000",
+      "patched_hex": "34e0"
+    },
+    {
+      "file_offset_start": "0x26743",
+      "file_offset_end_exclusive": "0x26745",
+      "original_hex": "0000",
+      "patched_hex": "f021"
+    },
+    {
+      "file_offset_start": "0x26746",
+      "file_offset_end_exclusive": "0x2674d",
+      "original_hex": "00000000000000",
+      "patched_hex": "805201900a3916"
+    },
+    {
+      "file_offset_start": "0x2674f",
+      "file_offset_end_exclusive": "0x26769",
+      "original_hex": "0000000000000000000000000000000000000000000000000000",
+      "patched_hex": "14e00314aae10180527a7aff97e00314aa787cff97e00314aa21"
+    },
+    {
+      "file_offset_start": "0x2676a",
+      "file_offset_end_exclusive": "0x26771",
+      "original_hex": "00000000000000",
+      "patched_hex": "8052717bff9721"
+    },
+    {
+      "file_offset_start": "0x26772",
+      "file_offset_end_exclusive": "0x26776",
+      "original_hex": "00000000",
+      "patched_hex": "805261aa"
+    },
+    {
+      "file_offset_start": "0x26777",
+      "file_offset_end_exclusive": "0x26779",
+      "original_hex": "0000",
+      "patched_hex": "b9e0"
+    },
+    {
+      "file_offset_start": "0x2677b",
+      "file_offset_end_exclusive": "0x26781",
+      "original_hex": "000000000000",
+      "patched_hex": "f01f900a3909"
+    },
+    {
+      "file_offset_start": "0x26783",
+      "file_offset_end_exclusive": "0x26789",
+      "original_hex": "000000000000",
+      "patched_hex": "143fa0017180"
+    },
+    {
+      "file_offset_start": "0x2678b",
+      "file_offset_end_exclusive": "0x2678e",
+      "original_hex": "000000",
+      "patched_hex": "543f30"
+    },
+    {
+      "file_offset_start": "0x2678f",
+      "file_offset_end_exclusive": "0x26791",
+      "original_hex": "0000",
+      "patched_hex": "7140"
+    },
+    {
+      "file_offset_start": "0x26793",
+      "file_offset_end_exclusive": "0x26795",
+      "original_hex": "0000",
+      "patched_hex": "5404"
+    },
+    {
+      "file_offset_start": "0x26797",
+      "file_offset_end_exclusive": "0x26799",
+      "original_hex": "0000",
+      "patched_hex": "14e0"
+    },
+    {
+      "file_offset_start": "0x2679b",
+      "file_offset_end_exclusive": "0x2679d",
+      "original_hex": "0000",
+      "patched_hex": "f021"
+    },
+    {
+      "file_offset_start": "0x2679e",
+      "file_offset_end_exclusive": "0x267a5",
+      "original_hex": "00000000000000",
+      "patched_hex": "805201900a3920"
+    },
+    {
+      "file_offset_start": "0x267a6",
+      "file_offset_end_exclusive": "0x267b8",
+      "original_hex": "000000000000000000000000000000000000",
+      "patched_hex": "8052f35341a9f55b42a9fd7bc4a8c0035fd6"
+    },
+    {
+      "file_offset_start": "0x26880",
+      "file_offset_end_exclusive": "0x26881",
+      "original_hex": "00",
+      "patched_hex": "61"
+    },
+    {
+      "file_offset_start": "0x26883",
+      "file_offset_end_exclusive": "0x26889",
+      "original_hex": "000000000000",
+      "patched_hex": "b0211040f9a1"
+    },
+    {
+      "file_offset_start": "0x2688b",
+      "file_offset_end_exclusive": "0x26895",
+      "original_hex": "00000000000000000000",
+      "patched_hex": "b4210441793f20037140"
+    },
+    {
+      "file_offset_start": "0x26897",
+      "file_offset_end_exclusive": "0x268a4",
+      "original_hex": "00000000000000000000000000",
+      "patched_hex": "547c89ff176979ff977a89ff17"
+    },
+    {
+      "file_offset_start": "0x26980",
+      "file_offset_end_exclusive": "0x26986",
+      "original_hex": "000000000000",
+      "patched_hex": "fd7bb7a9fd03"
+    },
+    {
+      "file_offset_start": "0x26987",
+      "file_offset_end_exclusive": "0x26992",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "91f35701a9f65f02a9f403"
+    },
+    {
+      "file_offset_start": "0x26993",
+      "file_offset_end_exclusive": "0x26996",
+      "original_hex": "000000",
+      "patched_hex": "2a9403"
+    },
+    {
+      "file_offset_start": "0x26997",
+      "file_offset_end_exclusive": "0x26999",
+      "original_hex": "0000",
+      "patched_hex": "35e0"
+    },
+    {
+      "file_offset_start": "0x2699b",
+      "file_offset_end_exclusive": "0x269a2",
+      "original_hex": "00000000000000",
+      "patched_hex": "f001904a392103"
+    },
+    {
+      "file_offset_start": "0x269a3",
+      "file_offset_end_exclusive": "0x269a5",
+      "original_hex": "0000",
+      "patched_hex": "3460"
+    },
+    {
+      "file_offset_start": "0x269a7",
+      "file_offset_end_exclusive": "0x269ae",
+      "original_hex": "00000000000000",
+      "patched_hex": "b0151040f9d502"
+    },
+    {
+      "file_offset_start": "0x269af",
+      "file_offset_end_exclusive": "0x269ba",
+      "original_hex": "0000000000000000000000",
+      "patched_hex": "b4a10641793f2003712002"
+    },
+    {
+      "file_offset_start": "0x269bb",
+      "file_offset_end_exclusive": "0x269c2",
+      "original_hex": "00000000000000",
+      "patched_hex": "54a00240f91f5c"
+    },
+    {
+      "file_offset_start": "0x269c3",
+      "file_offset_end_exclusive": "0x269c9",
+      "original_hex": "000000000000",
+      "patched_hex": "b9e00315aa01"
+    },
+    {
+      "file_offset_start": "0x269ca",
+      "file_offset_end_exclusive": "0x269da",
+      "original_hex": "00000000000000000000000000000000",
+      "patched_hex": "8052d97aff97e00315aae1018052e2c3"
+    },
+    {
+      "file_offset_start": "0x269db",
+      "file_offset_end_exclusive": "0x269e2",
+      "original_hex": "00000000000000",
+      "patched_hex": "916d71ff97f603"
+    },
+    {
+      "file_offset_start": "0x269e3",
+      "file_offset_end_exclusive": "0x269e9",
+      "original_hex": "000000000000",
+      "patched_hex": "2aa00240f921"
+    },
+    {
+      "file_offset_start": "0x269ea",
+      "file_offset_end_exclusive": "0x269f1",
+      "original_hex": "00000000000000",
+      "patched_hex": "8052d17aff9776"
+    },
+    {
+      "file_offset_start": "0x269f3",
+      "file_offset_end_exclusive": "0x269f5",
+      "original_hex": "0000",
+      "patched_hex": "3421"
+    },
+    {
+      "file_offset_start": "0x269f6",
+      "file_offset_end_exclusive": "0x269fa",
+      "original_hex": "00000000",
+      "patched_hex": "8052a1aa"
+    },
+    {
+      "file_offset_start": "0x269fb",
+      "file_offset_end_exclusive": "0x269fd",
+      "original_hex": "0000",
+      "patched_hex": "b9e1"
+    },
+    {
+      "file_offset_start": "0x269ff",
+      "file_offset_end_exclusive": "0x26a14",
+      "original_hex": "000000000000000000000000000000000000000000",
+      "patched_hex": "f03f900a39f35741a9f65f42a9fd7bc9a87989ff17"
+    }
+  ]
+}
